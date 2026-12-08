@@ -1,0 +1,2 @@
+/* Public business settings. Never put credentials here. */
+window.SOLAR_CONFIG={brand:'Aainath Renewable Energy',legalName:'Aainath Renewable Energy LLP',phone:'+916350411094',phoneLabel:'+91 63504 11094',whatsapp:'916350411094',email:'',mapUrl:'https://maps.app.goo.gl/jGAT2fnCGkJoGsJd7?g_st=aw',address:'Rajasthan, India',founder:'',responseMinutes:15,generationPerKwYear:1500,costPerKw:55000,areaPerKw:100,leadEndpoint:'',businessHours:'',instagram:'',facebook:''};

@@ -1,0 +1,7 @@
+*.zip
+*.log
+.env*
+notes/
+originals/
+__pycache__/
+.DS_Store
